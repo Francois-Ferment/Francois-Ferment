@@ -9,8 +9,35 @@
 
 ---
 
+## 🚀 À la une : VM Factory
+
+<p align="center"><b>🏭 Un laboratoire virtuel complet, prêt à l'emploi, en quelques clics.</b></p>
+
+VM Factory crée des machines virtuelles déjà configurées et les déploie dans **VirtualBox** ou **VMware**, pour monter un lab réseau sans passer des heures à tout installer à la main.
+
+- 🖥️ **Un catalogue de systèmes prêts à démarrer :** Windows Server 2025, Windows 11, pfSense, Debian, AlmaLinux
+- 🌐 **Un réseau déjà câblé :** machines placées derrière pfSense, adresses IP fixes, DHCP, DNS et Active Directory configurés si besoin
+- 👥 **En solo ou en groupe :** sur son propre PC, ou avec un serveur qui distribue les mêmes labs à toute une classe ou une équipe
+
+🤝 Projet mené en binôme avec [Julien Chatillon](https://github.com/JulienChatillon) pendant notre stage de BTS SIO.<br>
+🐧 **Ma partie :** le lanceur et le serveur, le catalogue d'images, les machines Linux, et l'organisation des tests.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Licence-MIT-C4A15E?style=flat-square" alt="Licence MIT" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white" alt="VirtualBox" />
+  <img src="https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white" alt="VMware" />
+  <img src="https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white" alt="Debian" />
+  <img src="https://img.shields.io/badge/AlmaLinux-000000?style=flat-square&logo=almalinux&logoColor=white" alt="AlmaLinux" />
+</p>
+
+<p align="center">
+  <a href="LIEN-DU-DEPOT"><img src="https://img.shields.io/badge/👉_Voir_le_dépôt_VM_Factory-843827?style=for-the-badge&logo=github&logoColor=white" alt="Voir le dépôt VM Factory" /></a>
+</p>
+
+---
+
 ## 🙋‍♂️ En quelques lignes
-- 🎓 Étudiant en **2e année de BTS SIO option SISR** à MyDigitalSchool
 - 🔭 En ce moment : je mets en place la **supervision de mon homelab Proxmox** (métriques, tableaux de bord, alertes)
 - 🌱 J'apprends : **Git** et l'**automatisation des déploiements** avec GitHub Actions
 - 🤝 Je cherche une **alternance** pour septembre 2027 (Bachelor Cybersécurité & Administrateur Réseau)
@@ -18,16 +45,8 @@
 
 ---
 
-## 📂 Ce que vous trouverez sur ce GitHub
-
-| 🌐 Portfolio : code source | 🏭 VM Factory |
-| :--- | :--- |
-| **Statut :** 🔜 En préparation<br><br>Le code de [francois-ferment.fr](https://francois-ferment.fr) et sa chaîne de publication : à chaque modification poussée ici, le site se met à jour tout seul sur mon serveur grâce à GitHub Actions. | **Statut :** 🔧 En développement, en binôme<br><br>Un outil pour déployer des machines virtuelles prêtes à l'emploi en quelques clics, à partir d'un catalogue d'images : lanceur en Go, outil d'administration en Python, images construites avec Packer et QEMU. |
-
----
-
 ## ⚙️ Stack Technique
-Étudiant en BTS SIO option SISR (Solutions d'Infrastructure, Systèmes et Réseaux), je conçois, sécurise et maintiens des infrastructures : de l'hyperviseur jusqu'au service mis en ligne.
+Je conçois, sécurise et maintiens des infrastructures : de l'hyperviseur jusqu'au service mis en ligne.
 
 ### 🖥️ Systèmes & Virtualisation
 ![Proxmox](https://img.shields.io/badge/Proxmox_VE-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
@@ -49,17 +68,10 @@
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 
 ### 🧑‍💻 Scripting & Développement
-![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
-
----
-
-## 📈 Mon activité sur GitHub
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Francois-Ferment&show_icons=true&locale=fr&bg_color=323F4D&title_color=C4A15E&text_color=F8F4EE&icon_color=C4A15E&hide_border=true" alt="Statistiques GitHub" />
-</p>
-
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
