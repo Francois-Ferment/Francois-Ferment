@@ -32,7 +32,7 @@ VM Factory crée des machines virtuelles déjà configurées et les déploie dan
 </p>
 
 <p align="center">
-  <a href="LIEN-DU-DEPOT"><img src="https://img.shields.io/badge/👉_Voir_le_dépôt_VM_Factory-843827?style=for-the-badge&logo=github&logoColor=white" alt="Voir le dépôt VM Factory" /></a>
+  <a href="https://github.com/vmfactory-project/vm-factory"><img src="https://img.shields.io/badge/👉_Voir_le_dépôt_VM_Factory-843827?style=for-the-badge&logo=github&logoColor=white" alt="Voir le dépôt VM Factory" /></a>
 </p>
 
 ---
